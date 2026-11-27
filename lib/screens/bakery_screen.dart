@@ -15,7 +15,7 @@ class BakeryScreen extends StatefulWidget {
 class _BakeryScreenState extends State<BakeryScreen> {
   String _tab = 'Inventario';
   String _search = '';
-
+// funcionamiento de su papa
   static const List<MapEntry<String, String>> _ingredientImageChoices = [
     MapEntry('Harina de trigo (assets/harina.jpg)', 'assets/harina.jpg'),
     MapEntry('Mantequilla (assets/mantequilla.jpg)', 'assets/mantequilla.jpg'),

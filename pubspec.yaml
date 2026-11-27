@@ -1,0 +1,42 @@
+name: bake_go
+description: "Plataforma de panaderías Bake Go"
+publish_to: 'none' 
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+dev_dependencies:
+
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+  - assets/hornitos.jpg
+  - assets/chipre.jpg
+  - assets/cosecha.jpg
+  - assets/logo.png
+  - assets/croissant.jpg
+  - assets/masa_madre.jpg
+  - assets/rollos_de_canela.jpg
+  - assets/tarta_frutos_rojos.jpg
+  - assets/galletas_chocolate.jpg
+  - assets/chocolate.jpg
+  - assets/panes1.jpg
+  - assets/pan.jpg
+  - assets/perfil.jpg
+  - assets/harina.jpg
+  - assets/mantequilla.jpg
+  - assets/levadura.jpg
+
+
+  
